@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quán nước Meo Vương</title>
+    <style>
+        /* reset CSS */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* định dạng chung */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.5;
+            background: #fff8f0;
+            color: #333;
+            width: 100%;
+            max-width: 1280px;
+            padding: 0 20px;
+            overflow-x: hidden;
+        }
+
+        /* header */
+        header {
+            background-color: #8b4513;
+            color: white;
+            padding: 16px 0;
+        }
+
+        /* header-content */
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* logo */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            width: 45px;
+            height: 45px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        /* nav */
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+        }
+
+        nav a:hover {
+            background-color: #d2691e;
+            border-radius: 6px;
+        }
+
+        /* Main */
+        main {
+            margin: 30px auto;
+        }
+
+        h1 {
+            font-size: 32px;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        /* Lưới sản phẩm */
+        section {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        article {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            padding: 16px;
+            transition: all 300ms ease-out;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+            border-color: red;
+            box-shadow: 0 5px 12px #0003;
+        }
+
+        article h3 {
+            font-size: 20px;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            color: #8b4513;
+        }
+
+        article img {
+            display: flex;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border: 1px solid black;
+        }
+
+        article p {
+            margin-top: 10px;
+            line-clamp: 1.5;
+            height: 3em;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+        }
+
+        /* Mobile */
+        @media (max-width: 599px) {
+            .header-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            article {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+
+         /* Tablet */
+        @media (min-width: 600px) and (max-width: 1024px) {
+            .header-content {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 10px;
+            }
+
+            article {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+             p {
+                font-size: 14px;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- header -->
+    <header>
+        <div class="header-content">
+            <!-- logo -->
+            <div class="logo">
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\logo.jpg" 
+                    alt="Logo quán nước"> 
+            </div>
+
+            <!-- nav -->
+            <nav>
+                <a href="#sanpham">Sản phẩm</a>
+                <a href="#lienhe">Liên hệ</a>
+            </nav>
+        </div>
+    </header>
+    <hr>
+
+    <!-- main -->
+    <main>
+        <!-- h1 -->
+        <h1 id="sanpham">Danh sách sản phẩm</h1>
+
+        <section>
+
+            <!-- sản phầm 1 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Macha Latte</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp1.jpg" 
+                    alt="Macha Latte">
+
+                <!-- mô tả -->
+                <p>Sự kết hợp giữa trà xanh matcha thơm nhẹ và sữa tươi béo mịn,
+                     mang đến hương vị thanh dịu, hấp dẫn.</p>
+            </article>
+
+            <!-- sản phầm 2 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Bạc Xỉu Đá</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp2.jpg" 
+                    alt="Bạc Xỉu Đá">
+                    
+                <!-- mô tả -->
+                <p>Sự hòa quyện giữa sữa tươi béo ngậy và cà phê đậm đà, 
+                    mang đến vị ngọt dịu, thơm nhẹ và dễ uống.</p>
+            </article>
+
+            <!-- sản phầm 3 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Trà Đào</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp3.jpg"
+                    alt="Trà Đào">
+                    
+                <!-- mô tả -->
+                <p>Trà đào thanh mát kết hợp cùng những miếng đào giòn ngọt, 
+                    mang đến hương vị chua ngọt dễ chịu.</p>
+            </article>
+
+            <!-- sản phầm 4 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Soda Bạc Hà Việt Quất</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp4.jpg" 
+                    alt="Soda Bạc Hà Việt Quất">
+                    
+                <!-- mô tả -->
+                <p>Vị chua ngọt của việt quất kết hợp cùng bạc hà the mát và soda sủi bọt, 
+                    tạo cảm giác sảng khoái.</p>
+            </article>
+
+            <!-- sản phầm 5 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Kem Ly</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp5.jpg" 
+                    alt="Kem Ly">
+                    
+                <!-- mô tả -->
+                <p>Những viên kem mềm mịn, mát lạnh với hương vị ngọt ngào,
+                    là món tráng miệng hấp dẫn cho mọi lứa tuổi.</p>
+            </article>
+
+            <!-- sản phầm 6 -->
+            <article>
+                <!-- tên sản phẩm -->
+                <h3>Cacao Nóng</h3>
+
+                <!-- hình ảnh -->
+                <img src="D:\NGUYEN_TA_DIEU_LINH\TH_TKW\17-DieuLinh-CSS-BT7\sp6.jpg" 
+                    alt="Cacao Nóng">
+                    
+                <!-- mô tả -->
+                <p>Cacao nóng thơm lừng, hòa quyện cùng sữa tươi béo ngậy, 
+                    mang đến cảm giác ấm áp và ngọt ngào.</p>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
